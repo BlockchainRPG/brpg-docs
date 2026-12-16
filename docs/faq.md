@@ -97,7 +97,7 @@ When someone signs up with your referral link and purchases an eligible pack dro
 
 Opening uses the pack. Claiming the reward requires a second wallet approval. While the window is open, the game checks for confirmation automatically.
 
-If you chose **Finish later**, return to the same tab and wallet. Look under **Packs** in Classic or **Inventory → Sticker packs** in Dashboard. Choose **Resume opening** if you haven't claimed yet, or **Check confirmation** if you've already submitted the claim. Don't sign a submitted claim again. [See how to resume an opening](./resources/packs/opening-packs.md#resume-an-opening).
+If you chose **Finish later**, return to the same tab and wallet. In Dashboard, select the clock in the header to find your capsule, even if you dismissed the notification. In Classic, look under **Packs**. Don't sign a submitted claim again. [See how to resume an opening](./resources/packs/opening-packs.md#resume-an-opening).
 
 ### Can I change my name without switching wallets?
 
