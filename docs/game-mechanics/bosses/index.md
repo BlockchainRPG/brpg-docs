@@ -35,4 +35,8 @@ Bosses have their own Loot Table. To receive a drop, a player must do enough cum
 
 Bosses can be summoned via the Summon Button on the Bosses Screen. **Private bosses** cost 50% more to summon and have 50% more HP — only the summoner can attack a private boss.
 
-![Boss Screen](./img/boss.png)
+In [Dashboard → Boss Fight](https://dash.blockchainrpg.io/boss), look for the same portrait on the boss card and in **+ Summon**. The **Next loot** bar tracks your damage toward the next roll. In this example, the Holiday Treant card shows 300 of 500 damage, so another 200 damage earns a roll.
+
+<img src="/img/frostfall/cards.webp" width="440" alt="Giant Treant and Holiday Treant cards showing remaining HP and progress toward the next loot roll." />
+
+![Classic Boss screen with Summon and Refresh buttons](./img/boss.png)

@@ -1,8 +1,10 @@
 # Boss List
 
-Here are the different Bosses that you can summon and fight normally
+Use these portraits to match a boss in Dashboard's **+ Summon** menu to its card on the Boss Fight screen. Event bosses only appear during their own events.
 
 ## Shelly
+
+<img src={require("./img/shelly.webp").default} width="184" height="184" alt="Shelly, a smiling snail with a spiral shell in the surf." />
 
 From the murky swamplands slithers Shelly, a giant snail with a chip on her shell. She’s not angry at you—well, not just you—she’s furious her name isn’t Gary. Now she vents her jealousy with crushing shell slams and sticky slime, determined to prove she’s the true legend of the swamp.
 
@@ -32,6 +34,8 @@ From the murky swamplands slithers Shelly, a giant snail with a chip on her shel
 
 ## Giant Slime
 
+<img src={require("./img/giant.slime.webp").default} width="184" height="184" alt="Giant Slime, a green blob leaping out of the water." />
+
 The Giant Slime is a Common boss that can be summoned
 
 ### Summoning Cost
@@ -57,6 +61,8 @@ The Giant Slime is a Common boss that can be summoned
 | 10%  | [Special Loot Table](/docs/game-mechanics/loottables#special-loot-table) |
 
 ## Giant Treant
+
+<img src={require("./img/giant.treant.webp").default} width="184" height="184" alt="Giant Treant with leafy branches and a wooden beard." />
 
 The Giant Treant is an Uncommon boss that can be summoned.
 
@@ -88,6 +94,8 @@ These bosses are available to summon and fight only for a limited time
 
 ## Easter Bunny
 
+<img src={require("./img/easter.bunny.webp").default} width="184" height="184" alt="Easter Bunny wearing a teal scarf among painted eggs." />
+
 The Easter Bunny is an Uncommon boss that can be summoned for a limited time
 
 ### Summoning Cost
@@ -114,6 +122,8 @@ The Easter Bunny is an Uncommon boss that can be summoned for a limited time
 | 20%  | [Special Loot Table](/docs/game-mechanics/loottables#special-loot-table)     |
 
 ## Holiday Treant
+
+<img src={require("./img/holiday.treant.webp").default} width="184" height="184" alt="Holiday Treant with snowy branches and a red winter hat." />
 
 The Holiday Treant is an Uncommon boss available during [Frostfall 2026](../../resources/events/frostfall-2026.md). Summons and fights close on **February 2, 2027 at 00:00 UTC**. The values below are for a public summon.
 
