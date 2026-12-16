@@ -24,6 +24,19 @@ const config = {
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
 
+  markdown: {
+    async parseFrontMatter(params) {
+      const result = await params.defaultParseFrontMatter(params);
+      // Only opt-in drafts on their own Cloudflare Pages preview branch.
+      const branch = process.env.CF_PAGES_BRANCH;
+      if (process.env.CF_PAGES === "1" && branch && branch !== "main" &&
+          result.frontMatter.preview_branch === branch) {
+        result.frontMatter.draft = false;
+      }
+      return result;
+    },
+  },
+
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
   // to replace "en" with "zh-Hans".
