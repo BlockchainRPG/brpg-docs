@@ -67,6 +67,10 @@ See the [Healing guide](/docs/game-mechanics/healing) for more.
 
 Bosses are powerful, high-reward monsters that the whole community can fight together. A boss shares the same HP pool across everyone attacking it, so every hit contributes to bringing it down. You earn one roll on the boss's loot table for every 1% of its max HP you damage. Bosses can also be summoned, including private bosses only you can attack. See the [Bosses guide](/docs/game-mechanics/bosses).
 
+### Why can't I find the Holiday Treant?
+
+The [Frostfall 2026](./resources/events/frostfall-2026.md) event adds one public Holiday Treant per UTC day. If it's already been defeated, players can still summon another during the event. The regular Giant Treant has different drops.
+
 ## Items, NFTs & the Economy
 
 ### How does staking and unstaking work?
@@ -87,7 +91,17 @@ When someone signs up with your referral link and purchases an eligible pack dro
 
 ### What are stickers?
 
-Stickers are collectible NFTs you can acquire, trade, and sell. They currently provide no in-game stat benefits, but holding a sticker in your unstaked inventory unlocks the matching emoji in our Discord server. See the [Stickers page](/docs/game-mechanics/stickers).
+[Stickers](./game-mechanics/stickers.md) are collectible NFTs you can send in chat or use as a profile avatar. They don't boost combat stats. Keep them unstaked for Discord emoji roles.
+
+### My pack disappeared after I approved the opening. Where's my reward?
+
+Opening uses the pack. Claiming the reward requires a second wallet approval. While the window is open, the game checks for confirmation automatically.
+
+If you chose **Finish later**, return to the same tab and wallet. Look under **Packs** in Classic or **Inventory → Sticker packs** in Dashboard. Choose **Resume opening** if you haven't claimed yet, or **Check confirmation** if you've already submitted the claim. Don't sign a submitted claim again. [See how to resume an opening](./resources/packs/opening-packs.md#resume-an-opening).
+
+### Can I change my name without switching wallets?
+
+Yes. In your Dashboard profile menu, choose **Change name**. This costs **10,000 staked GP** and doesn't change your wallet address. See [Chat and player profiles](./game-mechanics/chat-and-profiles.md).
 
 ### Where can I buy character packs and items?
 

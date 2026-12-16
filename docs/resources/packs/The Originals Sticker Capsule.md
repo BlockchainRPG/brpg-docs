@@ -1,6 +1,6 @@
 # The Originals Sticker Capsule
 
-The FIRST ever sticker capsule for BRPG. There will only be 1000 ever minted. Each capsule will contain a random sticker from the originals set.
+BlockchainRPG's first sticker capsule contains **one random sticker** from the Originals set. The Frostfall reward and the Shop capsule are the same item, not separate editions.
 
 ![Originals Sticker Capsule Banner](./img/originals-capsule-banner.jpg)
 
@@ -12,15 +12,25 @@ The FIRST ever sticker capsule for BRPG. There will only be 1000 ever minted. Ea
 
 **Max Supply:** 1000
 
-**Price:** 0.005 GOLD
+**Original 2022 drop price:** 0.005 GOLD ([original listing](https://nfthive.io/drop/nfthivedrops/281))
 
-## Drop Link
+## How to get one
 
-https://nfthive.io/drop/nfthivedrops/281
+- **Shop:** Buy a capsule for **250,000 staked GP** in the [Dashboard Shop](https://dash.blockchainrpg.io/shop) or Classic while supplies last.
+- **Frostfall 2026:** Each [Holiday Treant loot roll](../events/frostfall-2026.md) has a **5% chance** to drop a capsule into your wallet.
+- **Arena:** When the [daily drawing](../../game-mechanics/arena.md#daily-capsule-drawing) is active, settled matches earn tickets. Buying capsules doesn't.
+
+<img src="/img/frostfall/shop.webp" width="390" alt="Dashboard Shop with one Originals Sticker Capsule selected for 250,000 GP." />
+
+*Check the quantity and total before choosing Buy. The balance shown is an example.*
 
 ## How to open
 
-You can open this pack by going here: https://neftyblocks.com/c/brpg/packs
+Leave the capsule **unstaked**. In [Inventory → Unstaked](https://dash.blockchainrpg.io/inventory?tab=unstaked), select **Open capsule**. Choose **Open in wallet**, then **Claim & reveal** when ready. Each step needs its own approval. You can [resume a pending opening](./opening-packs.md#resume-an-opening) even after Frostfall ends.
+
+The odds below apply **after you open a capsule**, not to the boss fight. [View your Originals collection](https://dash.blockchainrpg.io/inventory?tab=unstaked&set=originals) or [set a sticker as your avatar](../../game-mechanics/stickers.md).
+
+<img src="/img/frostfall/pack.webp" width="510" alt="Legendary Science Baby! sticker reveal with Use as avatar, View collection, and Open another buttons." />
 
 ## Drops
 

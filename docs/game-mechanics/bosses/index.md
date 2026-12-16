@@ -4,7 +4,7 @@ Bosses are unique powerful monsters that players can fight for greater rewards, 
 
 Bosses share the same HP across all attackers, so the whole community can chip away at a boss together — every fight contributes to bringing it down.
 
-Each boss will have a rarity which will dictate the strength and rewards of the boss.
+See the [boss list](./bosslist.md) for summon costs, stats, and drops. During [Frostfall 2026](../../resources/events/frostfall-2026.md), look for the **Holiday Treant** in addition to the regular Giant Treant.
 
 ## Cooldowns
 
@@ -35,4 +35,8 @@ Bosses have their own Loot Table. To receive a drop, a player must do enough cum
 
 Bosses can be summoned via the Summon Button on the Bosses Screen. **Private bosses** cost 50% more to summon and have 50% more HP — only the summoner can attack a private boss.
 
-![Boss Screen](./img/boss.png)
+In [Dashboard → Boss Fight](https://dash.blockchainrpg.io/boss), look for the same portrait on the boss card and in **+ Summon**. The **Next loot** bar tracks your damage toward the next roll. In this example, the Holiday Treant card shows 300 of 500 damage, so another 200 damage earns a roll.
+
+<img src="/img/frostfall/cards.webp" width="440" alt="Giant Treant and Holiday Treant cards showing remaining HP and progress toward the next loot roll." />
+
+![Classic Boss screen with Summon and Refresh buttons](./img/boss.png)

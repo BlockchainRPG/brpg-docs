@@ -20,6 +20,8 @@ In efforts to reduce bots, support the dev team, and to provide continuous updat
 
 Players may purchase a Character NFT Pack from our [Starter Pack Drop](https://nfthive.io/drop/199?referral=brpg) or from the secondary markets.
 
+If you bought a Starter Pack, [open it from your unstaked inventory in Classic](../resources/packs/opening-packs.md) first. Stake and recruit the **character** you receive, not the unopened pack.
+
 ## The First Hunt
 
 Congratulations! You are now ready to go on your first hunt!

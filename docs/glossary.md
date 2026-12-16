@@ -92,7 +92,11 @@ BlockchainRPG has its own vocabulary that mixes classic RPG concepts with blockc
 
 **NeftyBlocks** — The third-party WAX platform used for blending BlockchainRPG items.
 
-**Sticker** — A collectible NFT with no in-game stat benefit; holding one in your unstaked inventory unlocks the matching emoji in the Discord server.
+**Sticker** — A collectible NFT you can [send in chat or use as an avatar](./game-mechanics/stickers.md). Stickers don't affect combat stats.
+
+**Originals Sticker Capsule** — A [pack](./resources/packs/opening-packs.md) containing one random Originals sticker. It opens from your unstaked wallet inventory.
+
+**Essence Chest** — A [chest](./resources/packs/essence-chest.md) you open while staked to receive ten Essences.
 
 **Pack / Drop** — A purchasable bundle (such as the Starter Pack) that can contain characters and items at various rarities.
 
