@@ -22,5 +22,5 @@ Open your own profile in [Dashboard](https://dash.blockchainrpg.io/) and select 
 
 <img src="/img/frostfall/avatar.webp" width="560" alt="Choose avatar window with Science Baby! selected and Save avatar at the bottom right." />
 
-- **Change avatar:** Pick a [sticker you own](./stickers.md) and save it. Your choice appears on your profile and in chat. Choose **Default** to remove it. If you no longer own that sticker, your avatar reverts to the default.
+- **Change avatar:** Pick a [sticker you own](./stickers.md) and choose **Save avatar**. Your choice appears on your profile and in chat. To remove it, select **Default avatar** and save. If you no longer own that sticker, your avatar reverts to the default.
 - **Change name:** Enter a new player name and review the cost and remaining balance before confirming. A name change costs **10,000 staked GP**. It doesn't change your WAX account or rename a character.

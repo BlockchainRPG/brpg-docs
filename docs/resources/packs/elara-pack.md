@@ -1,6 +1,6 @@
 # Elara Pack
 
-Each pack contains one Elara character of random rarity. [Open the pack from your unstaked inventory](./opening-packs.md#open-a-capsule-or-character-pack), then claim your character.
+Each pack contains one Elara character of random rarity. [Open the pack from your unstaked inventory in Classic](./opening-packs.md#open-a-capsule-or-character-pack), then claim your character.
 
 ## Pack Details
 

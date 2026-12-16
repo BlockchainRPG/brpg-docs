@@ -95,7 +95,9 @@ When someone signs up with your referral link and purchases an eligible pack dro
 
 ### My pack disappeared after I approved the opening. Where's my reward?
 
-Opening a character pack or Originals capsule and claiming the reward are separate steps. Check **Packs** or **Sticker packs** with the same wallet. Choose **Resume opening** to finish a claim or **Check confirmation** if you've already signed it. See [Opening packs and chests](./resources/packs/opening-packs.md).
+Opening uses the pack. Claiming the reward requires a second wallet approval. While the window is open, the game checks for confirmation automatically.
+
+If you chose **Finish later**, return to the same tab and wallet. Look under **Packs** in Classic or **Inventory → Sticker packs** in Dashboard. Choose **Resume opening** if you haven't claimed yet, or **Check confirmation** if you've already submitted the claim. Don't sign a submitted claim again. [See how to resume an opening](./resources/packs/opening-packs.md#resume-an-opening).
 
 ### Can I change my name without switching wallets?
 

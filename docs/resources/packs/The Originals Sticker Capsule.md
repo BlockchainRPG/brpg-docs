@@ -26,7 +26,7 @@ BlockchainRPG's first sticker capsule contains **one random sticker** from the O
 
 ## How to open
 
-Leave the capsule **unstaked**. Select it in [Inventory → Unstaked](https://dash.blockchainrpg.io/inventory?tab=unstaked), choose **Open in wallet**, then **Claim & reveal** when ready. Each step needs its own approval. You can [resume a pending opening](./opening-packs.md#resume-an-opening) even after Frostfall ends.
+Leave the capsule **unstaked**. In [Inventory → Unstaked](https://dash.blockchainrpg.io/inventory?tab=unstaked), select **Open capsule**. Choose **Open in wallet**, then **Claim & reveal** when ready. Each step needs its own approval. You can [resume a pending opening](./opening-packs.md#resume-an-opening) even after Frostfall ends.
 
 The odds below apply **after you open a capsule**, not to the boss fight. [View your Originals collection](https://dash.blockchainrpg.io/inventory?tab=unstaked&set=originals) or [set a sticker as your avatar](../../game-mechanics/stickers.md).
 

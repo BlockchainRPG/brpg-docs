@@ -4,28 +4,30 @@ sidebar_position: 1
 
 # Opening packs and chests
 
-Start by checking which inventory holds your item. **Capsules and character packs open from your wallet. Essence Chests open while staked.**
+Leave Originals capsules and Starter or Elara packs **unstaked**. Open Essence Chests **while staked**.
 
-| Item | Where to start in Dashboard | Reward |
+| Item | Where to start | Reward |
 | --- | --- | --- |
-| [Originals Sticker Capsule](<./The Originals Sticker Capsule.md>) | [Unstaked](https://dash.blockchainrpg.io/inventory?tab=unstaked) | One sticker |
-| Starter Pack or [Elara Pack](./elara-pack.md) | [Unstaked](https://dash.blockchainrpg.io/inventory?tab=unstaked) | One character |
-| [Essence Chest](./essence-chest.md) | [Staked](https://dash.blockchainrpg.io/inventory?tab=staked) | Ten Essences |
+| [Originals Sticker Capsule](<./The Originals Sticker Capsule.md>) | [Dashboard → Inventory → Unstaked](https://dash.blockchainrpg.io/inventory?tab=unstaked) → **Open capsule**, or Classic | One sticker |
+| Starter Pack or [Elara Pack](./elara-pack.md) | [Classic](https://classic.blockchainrpg.io/) → unstaked inventory | One character |
+| [Essence Chest](./essence-chest.md) | [Dashboard → Inventory → Staked](https://dash.blockchainrpg.io/inventory?tab=staked) → **Open**, or Classic | Ten Essences |
 
 ## Open a capsule or character pack
 
 1. Sign in with the wallet that owns the item. Select the pack in your unstaked inventory and check the pack number.
-2. Choose **Open in wallet** and approve the opening. This uses one pack. Wait while the game draws your reward.
+2. Choose **Open in wallet** and approve the opening. The pack window closes while your wallet handles the request. This uses one pack.
 3. When the reward is ready, choose **Claim & reveal**. Approve this second wallet transaction to claim your sticker or character.
 
 <img src="/img/frostfall/claim.webp" width="510" alt="The capsule is ready for its second wallet approval. Choose Claim & reveal." />
 
 ## Resume an opening
 
-You can choose **Finish later** while waiting. Sign back in with the same wallet and find the matching pack number under **Packs** or **Sticker packs**.
+If you leave the window open, the game checks automatically for your reward and for confirmation after you claim it. To close the window while waiting, choose **Finish later**.
 
-- **Resume opening** returns you to a draw or claim you haven't finished.
-- **Check confirmation** checks a claim you've already submitted. You don't need to sign it again or open another pack.
+Return to the same browser tab and wallet. Find the matching pack number under **Packs** in Classic or **Inventory → Sticker packs** in Dashboard. For Starter and Elara packs, use Classic.
+
+- **Before claiming:** Choose **Resume opening**, then **Claim & reveal** when ready.
+- **After submitting a claim:** Choose **Check confirmation** if shown. This restarts the automatic checks without another signature. If the entry is missing, check your wallet inventory and transaction history before trying again.
 
 ## Read the reveal
 
