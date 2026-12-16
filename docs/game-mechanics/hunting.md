@@ -10,6 +10,15 @@ To hunt, you need at least one Character NFT staked. You may purchase a Characte
 
 ## How to Hunt
 
+### Dash
+
+1. Open [Hunt areas](https://dash.blockchainrpg.io/hunt). Each card shows the enemies you might face, their HP and examples of possible loot. New to hunting? Start in the **Swamplands**.
+2. Open an area and choose a **difficulty** from 1 to 5. Check the enemy count, loot rolls on victory and cooldowns before you commit. You can preview these without connecting a wallet.
+3. Connect your wallet and choose **1–5** staked characters who are ready to hunt. You don't need to fill every slot.
+4. Select **Start Hunt** and confirm in your wallet. Opening an area alone never starts a hunt.
+
+### Classic
+
 1. On the Characters Screen, fill your hunt party with up to 5 staked characters.
 2. Click the "Hunt" button to open the Map.
 3. Choose a hunting ground (swamplands and others).
