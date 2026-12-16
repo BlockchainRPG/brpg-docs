@@ -4,7 +4,7 @@ Bosses are unique powerful monsters that players can fight for greater rewards, 
 
 Bosses share the same HP across all attackers, so the whole community can chip away at a boss together — every fight contributes to bringing it down.
 
-Each boss will have a rarity which will dictate the strength and rewards of the boss.
+See the [boss list](./bosslist.md) for summon costs, stats, and drops. During [Frostfall 2026](../../resources/events/frostfall-2026.md), look for the **Holiday Treant** in addition to the regular Giant Treant.
 
 ## Cooldowns
 

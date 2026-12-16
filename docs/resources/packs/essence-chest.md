@@ -6,6 +6,12 @@ The **Essence Chest** contains 10 Essences of random rarities. Chests must be op
     <img src="https://ipfs.neftyblocks.io/ipfs/QmRhEGtvc6gMgerhscFyMuZgbV6c9e1k6g1KTG5uAGPxXt" alt="Essence Chest" />
 </a>
 
+## How to open
+
+Select your chest in [Inventory → Staked](https://dash.blockchainrpg.io/inventory?tab=staked) and open it there. Don't unstake it first. The [reward reveal](./opening-packs.md#read-the-reveal) shows the Essence icons and counts by rarity. The counts add up to ten even if you see fewer than ten rows.
+
+<img src="/img/frostfall/chest.webp" width="510" alt="Example Essence Chest reveal: one Rare, two Uncommon, and seven Common Essences." />
+
 ## 🎲 Chest Mechanics
 
 Opening an Essence Chest grants you **10 off-chain rolls**, with results delivered **on-chain** at no cost. Each roll awards an Essence of a random rarity based on the probabilities below.

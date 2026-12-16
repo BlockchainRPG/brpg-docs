@@ -115,7 +115,7 @@ The Easter Bunny is an Uncommon boss that can be summoned for a limited time
 
 ## Holiday Treant
 
-The Holiday Treant is an Uncommon boss that can be summoned for a limited time.
+The Holiday Treant is an Uncommon boss available during [Frostfall 2026](../../resources/events/frostfall-2026.md). Summons and fights close on **February 2, 2027 at 00:00 UTC**. The values below are for a public summon.
 
 ### Summoning Cost
 
@@ -128,14 +128,14 @@ The Holiday Treant is an Uncommon boss that can be summoned for a limited time.
 | Stat | Amount |
 | ---- | ------ |
 | HP   | 50,000 |
-| ATK  | 15     |
-| DEF  | 15     |
+| ATK  | 20     |
+| DEF  | 20     |
 
 ### Drops
 
 | Odds | Outcome                                                                  |
 | ---- | ------------------------------------------------------------------------ |
-| 69%  | 10x GOLD                                                                 |
-| 1%   | [Elara Pack](/docs/resources/packs/elara-pack)                           |
+| 65%  | 10x GOLD                                                                 |
+| 5%   | [Originals Sticker Capsule](<../../resources/packs/The Originals Sticker Capsule.md>) |
 | 10%  | [Token Loot Table](/docs/game-mechanics/loottables#token-loot-table)     |
 | 20%  | [Special Loot Table](/docs/game-mechanics/loottables#special-loot-table) |

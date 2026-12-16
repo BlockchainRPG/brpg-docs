@@ -67,6 +67,14 @@ Complete **one Arena fight**, win or lose, to earn **one Rabbit Stew** from the 
 
 Daily quests reset at **midnight UTC**. Your fight counts for the day its **results are confirmed**, which may differ from the day you joined the queue.
 
+## Daily capsule drawing
+
+The capsule drawing is separate from the Rabbit Stew quest. **When the drawing is active**, look for the Originals Sticker Capsule panel in [Arena](https://dash.blockchainrpg.io/arena). It shows your tickets and the total for the day.
+
+- Each player earns **one ticket per settled match**, win or lose. A match that starts before midnight but settles after midnight counts toward the new UTC day.
+- Canceled, refunded, or unsettled matches don't earn tickets. Neither do Shop purchases.
+- Entries close at **00:00 UTC**. One winner receives an [Originals Sticker Capsule](<../resources/packs/The Originals Sticker Capsule.md>) on days with entries. Tickets don't carry over.
+
 ## Frequently asked questions
 
 ### Why am I still waiting for a match?
