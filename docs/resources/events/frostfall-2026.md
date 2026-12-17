@@ -14,11 +14,11 @@ Check the [public boss list](https://dash.blockchainrpg.io/boss) for **Holiday T
 
 <img src="/img/frostfall/cards.webp" width="440" alt="Dashboard boss cards: the leafy Giant Treant on the left and the snow-covered Holiday Treant in a red hat on the right." />
 
-To summon your own, select **+ Summon** on the Dashboard Boss Fight screen. A public summon costs **10,000 GP, 10 Uncommon Essences (UEE), and 50 Ironwood (IRNWOOD)**. A private summon costs 50% more, has 50% more HP, and only you can attack it.
+To summon your own, select **+ Summon** on the Dashboard Boss Fight screen. A public summon costs **2,000 GP, 2 Uncommon Essences (UEE), and 10 Ironwood (IRNWOOD)**. A private summon costs 3,000 GP, 3 UEE and 15 IRNWOOD, has 15,000 HP, and only you can attack it.
 
 <img src="/img/frostfall/boss.webp" width="430" alt="Holiday Treant selected in the Summon Boss window with Public highlighted and the three required resources listed." />
 
-*Select the tree in the red hat and check that the name says Holiday Treant. For a shared fight, choose Public. The 0.0001 GOLD shown here equals 10,000 GP.*
+*Select the tree in the red hat and check that the name says Holiday Treant. For a shared fight, choose Public. The screenshot shows the previous summon price.*
 
 ## Earn a capsule
 
