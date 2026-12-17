@@ -129,9 +129,11 @@ The Holiday Treant is an Uncommon boss available during [Frostfall 2026](../../r
 
 ### Summoning Cost
 
-- 10000 gp
-- 10 UEE
-- 50 IRNWOOD
+- 2000 gp
+- 2 UEE
+- 10 IRNWOOD
+
+Private summons cost 3,000 GP, 3 UEE and 15 IRNWOOD and have 15,000 HP.
 
 ### Stats
 
