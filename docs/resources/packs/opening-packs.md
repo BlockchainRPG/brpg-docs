@@ -24,10 +24,12 @@ Leave Originals capsules and Starter or Elara packs **unstaked**. Open Essence C
 
 If you leave the window open, the game checks automatically for your reward and for confirmation after you claim it. To close the window while waiting, choose **Finish later**.
 
-Return to the same browser tab and wallet. Find the matching pack number under **Packs** in Classic or **Inventory → Sticker packs** in Dashboard. For Starter and Elara packs, use Classic.
+Return to the same browser tab and wallet, even after a refresh.
 
-- **Before claiming:** Choose **Resume opening**, then **Claim & reveal** when ready.
-- **After submitting a claim:** Choose **Check confirmation** if shown. This restarts the automatic checks without another signature. If the entry is missing, check your wallet inventory and transaction history before trying again.
+- **Dashboard:** You can keep browsing while your sticker is drawn. Choose **View status** on the notification or select the clock in the header. If several transactions are pending, find your capsule number. Closing the notification doesn't cancel the opening. When your sticker is ready, choose **Claim & reveal** and approve the claim in your wallet.
+- **Classic:** Find the pack number under **Packs**. Choose **Resume opening** before claiming or **Check confirmation** after submitting a claim. Use Classic for Starter and Elara packs.
+
+**Already approved the claim?** Checking its status doesn't require a signature. Wait for confirmation rather than signing again. If the entry is missing, check your wallet inventory and transaction history before trying again.
 
 ## Read the reveal
 
