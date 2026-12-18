@@ -69,7 +69,7 @@ Bosses are powerful, high-reward monsters that the whole community can fight tog
 
 ### Why can't I find the Holiday Treant?
 
-The [Frostfall 2026](./resources/events/frostfall-2026.md) event adds one public Holiday Treant per UTC day. If it's already been defeated, players can still summon another during the event. The regular Giant Treant has different drops.
+The [Frostfall 2026](./resources/events/frostfall-2026.md) event adds up to one scheduled public Holiday Treant per UTC hour, provided the previous scheduled Treant has been defeated. Players can still summon another during the event. The regular Giant Treant has different drops.
 
 ## Items, NFTs & the Economy
 
