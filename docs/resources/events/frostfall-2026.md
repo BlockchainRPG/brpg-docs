@@ -22,7 +22,7 @@ To summon your own, select **+ Summon** on the Dashboard Boss Fight screen. A pu
 
 ## Earn a capsule
 
-Fight solo or send a [party of up to five characters](../../game-mechanics/bosses/index.md). Every 1% of the boss's maximum HP you deal in cumulative damage earns a loot roll. That's **100 damage per roll** against a newly spawned 10,000 HP public Treant. New Treants have 5 ATK and 5 DEF; existing summons retain their stored maximum HP.
+Fight solo or send a [party of up to five characters](../../game-mechanics/bosses/index.md). Every 1% of the boss's maximum HP you deal in cumulative damage earns a loot roll. That's **100 damage per roll** against a 10,000 HP public Treant. New Treants have 5 ATK and 5 DEF; existing summons retain their stored maximum HP.
 
 Each [Holiday Treant loot roll](../../game-mechanics/bosses/bosslist.md#holiday-treant) has a **5% chance** to award an **Originals Sticker Capsule**. That's a chance per roll, not a guaranteed capsule after 20 rolls. This year's reward replaces the Elara Pack from the 2024 event.
 
