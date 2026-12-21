@@ -17,7 +17,7 @@ BlockchainRPG's first sticker capsule contains **one random sticker** from the O
 ## How to get one
 
 - **Shop:** Buy a capsule for **250,000 staked GP** in the [Dashboard Shop](https://dash.blockchainrpg.io/shop) or Classic while supplies last.
-- **Frostfall 2026:** Each [Holiday Treant loot roll](../events/frostfall-2026.md) has a **5% chance** to drop a capsule into your wallet.
+- **Frostfall 2026:** The [Holiday Treant](../events/frostfall-2026.md) no longer drops capsules.
 - **Arena:** When the [daily drawing](../../game-mechanics/arena.md#daily-capsule-drawing) is active, settled matches earn tickets. Buying capsules doesn't.
 
 <img src="/img/frostfall/shop.webp" width="390" alt="Dashboard Shop with one Originals Sticker Capsule selected for 250,000 GP." />

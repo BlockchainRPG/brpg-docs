@@ -129,23 +129,22 @@ The Holiday Treant is an Uncommon boss available during [Frostfall 2026](../../r
 
 ### Summoning Cost
 
-- 10000 gp
-- 10 UEE
-- 50 IRNWOOD
+- 2000 gp
+- 2 UEE
+- 10 IRNWOOD
 
 ### Stats
 
 | Stat | Amount |
 | ---- | ------ |
 | HP   | 50,000 |
-| ATK  | 20     |
-| DEF  | 20     |
+| ATK  | 15     |
+| DEF  | 15     |
 
 ### Drops
 
 | Odds | Outcome                                                                  |
 | ---- | ------------------------------------------------------------------------ |
-| 65%  | 10x GOLD                                                                 |
-| 5%   | [Originals Sticker Capsule](<../../resources/packs/The Originals Sticker Capsule.md>) |
+| 70%  | 10x GOLD                                                                 |
 | 10%  | [Token Loot Table](/docs/game-mechanics/loottables#token-loot-table)     |
 | 20%  | [Special Loot Table](/docs/game-mechanics/loottables#special-loot-table) |
