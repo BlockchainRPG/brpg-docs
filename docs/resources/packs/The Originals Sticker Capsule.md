@@ -1,6 +1,6 @@
 # The Originals Sticker Capsule
 
-BlockchainRPG's first sticker capsule contains **one random sticker** from the Originals set. The Frostfall reward and the Shop capsule are the same item, not separate editions.
+BlockchainRPG's first sticker capsule contains **one random sticker** from the Originals set. Past Frostfall rewards and Shop capsules are the same item, not separate editions.
 
 ![Originals Sticker Capsule Banner](./img/originals-capsule-banner.jpg)
 
@@ -14,15 +14,9 @@ BlockchainRPG's first sticker capsule contains **one random sticker** from the O
 
 **Original 2022 drop price:** 0.005 GOLD ([original listing](https://nfthive.io/drop/nfthivedrops/281))
 
-## How to get one
+## Availability
 
-- **Shop:** Buy a capsule for **250,000 staked GP** in the [Dashboard Shop](https://dash.blockchainrpg.io/shop) or Classic while supplies last.
-- **Frostfall 2026:** The [Holiday Treant](../events/frostfall-2026.md) no longer drops capsules.
-- **Arena:** When the [daily drawing](../../game-mechanics/arena.md#daily-capsule-drawing) is active, settled matches earn tickets. Buying capsules doesn't.
-
-<img src="/img/frostfall/shop.webp" width="390" alt="Dashboard Shop with one Originals Sticker Capsule selected for 250,000 GP." />
-
-*Check the quantity and total before choosing Buy. The balance shown is an example.*
+The 1,000-capsule supply has been minted. Dashboard and Classic no longer sell capsules, and the [Holiday Treant](../events/frostfall-2026.md) no longer drops them. You can still open capsules you own.
 
 ## How to open
 
