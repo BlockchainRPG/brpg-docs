@@ -6,6 +6,8 @@ The **Essence Chest** contains 10 Essences of random rarities. Chests must be op
     <img src="https://ipfs.neftyblocks.io/ipfs/QmRhEGtvc6gMgerhscFyMuZgbV6c9e1k6g1KTG5uAGPxXt" alt="Essence Chest" />
 </a>
 
+A [Special Loot Table](../../game-mechanics/loottables.md#special-loot-table) roll has a **5% chance** to award one chest directly to your staked inventory.
+
 ## How to open
 
 Select your chest in [Inventory → Staked](https://dash.blockchainrpg.io/inventory?tab=staked) and open it there. Don't unstake it first. The [reward reveal](./opening-packs.md#read-the-reveal) shows the Essence icons and counts by rarity. The counts add up to ten even if you see fewer than ten rows.

@@ -60,7 +60,7 @@ BlockchainRPG has its own vocabulary that mixes classic RPG concepts with blockc
 
 **GOLD** — The primary in-game currency and token (symbol: GOLD), earned by hunting and spent on crafting, upgrades, and trading.
 
-**Loot Table** — A weighted list of possible rewards from a monster or boss. Examples include the Token, Essence, and Artifact loot tables, each with its own drop odds.
+**Loot Table** — A weighted list of possible rewards from a monster or boss. Examples include the [Token](./game-mechanics/loottables.md#token-loot-table), [Essence](./game-mechanics/loottables.md#essence-loot-table-elt), and [Artifact](./game-mechanics/loottables.md#artifact-loot-table-alt) loot tables, each with its own drop odds.
 
 **Drop** — An individual item awarded from a loot table after a successful hunt.
 

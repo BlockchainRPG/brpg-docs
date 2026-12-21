@@ -20,7 +20,7 @@ To summon your own, select **+ Summon** on the Dashboard Boss Fight screen. A pu
 
 Fight solo or send a [party of up to five characters](../../game-mechanics/bosses/index.md). Every 1% of the boss's maximum HP you deal in cumulative damage earns a loot roll. That's **500 damage per roll** against a 50,000 HP public Treant.
 
-The [Holiday Treant](../../game-mechanics/bosses/bosslist.md#holiday-treant) now shares Giant Treant's drops: 70% gold, 20% special loot and 10% token loot. Originals Sticker Capsules no longer drop. You can still [open capsules you already own](../packs/opening-packs.md).
+The [Holiday Treant](../../game-mechanics/bosses/bosslist.md#holiday-treant) now shares Giant Treant's drops: 70% gold, 20% [special loot](../../game-mechanics/loottables.md#special-loot-table) and 10% [token loot](../../game-mechanics/loottables.md#token-loot-table). Originals Sticker Capsules no longer drop. You can still [open capsules you already own](../packs/opening-packs.md).
 
 ## Adjust the snow
 
